@@ -5,7 +5,7 @@
 - นภัสกร สีเหลือง (123123)
 
 ## ลิงก์เว็บไซต์
-- Live Demo (Vercel): [รอใส่ลิงก์หลัง Deploy]
+- Live Demo (Vercel): [(https://phrae-travel-guide.vercel.app/]
 
 ## หลักการออกแบบ UI ที่ใช้
 - **โทนสี:** ขาวนวล (#FAF9F6), น้ำเงินม่อฮ่อม (#1E3A5F), น้ำตาลไม้สัก (#B4693E)
